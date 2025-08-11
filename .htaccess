@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Custom error handling
+ErrorDocument 404 /projects/crm/public/error_handler.php?code=404
+ErrorDocument 500 /projects/crm/public/error_handler.php?code=500
